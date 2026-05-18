@@ -1,18 +1,17 @@
-let opcao;
-while (opcao !== 3) {
-    
-    opcao = Number(prompt("Escolha uma das seguintes opções: " + "\n" + "1: inserir produtos" + "\n" + "2: listar produtos" + "\n" + "3: encerrar serviço"))
+let num;
+let soma = 0;
+let media = 0;
+let contador = 0;
+let i = 0;
 
-switch (opcao) {
-    case 1:
-        alert("Você não tem acesso à aba de inserir produtos pois não possui acesso de administrador.")
-        break;
-    case 2:
-        alert("Produtos esgotados.")
-        break;
-    case 3:
-        alert("Você encerrou o uso do sistema.")
-        break;
-}}
+do {
+    num = Number(prompt("Digite qualquer número de zero à 100"));
+    contador = i;
+    soma = soma + num;
+    i++
+} while (num !== 0);
 
-// "!==" significa desigualdade, comparando valor e tipos
+media = soma/contador;
+alert("a soma de todos seus números digitados é " + soma + ", a média obtida é igual a " + media.toFixed(2) + ", com um total de " + contador + " números digitados até digitar a zero");
+
+//ponto importante sobre o Do While: executa o comando ao menos uma vez antes de verificar se a condição é verdadeira ou não.
