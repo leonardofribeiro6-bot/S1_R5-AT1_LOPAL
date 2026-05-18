@@ -1,17 +1,18 @@
-let num;
-//repetir prompt se o usuário não digitar um número
-do {
-    num = Number(prompt("Digite um número para ver a tabuada dele"));
-} while (isNaN(num));
+let opcao;
+while (opcao !== 3) {
+    
+    opcao = Number(prompt("Escolha uma das seguintes opções: " + "\n" + "1: inserir produtos" + "\n" + "2: listar produtos" + "\n" + "3: encerrar serviço"))
 
-let resultadoTabuada = 0;
-let resposta = " ";
+switch (opcao) {
+    case 1:
+        alert("Você não tem acesso à aba de inserir produtos pois não possui acesso de administrador.")
+        break;
+    case 2:
+        alert("Produtos esgotados.")
+        break;
+    case 3:
+        alert("Você encerrou o uso do sistema.")
+        break;
+}}
 
-for (let i = 1; i <= 10; i++) {
-    resultadoTabuada = num * i;
-    resposta += num + " x " + i + " = " + resultadoTabuada + "\n"
-}
-alert(resposta)
-
-// barra e N quebra a linha do alert (\n)
-// "+=" serve para somar um valor a uma variável existente e guardar o novo resultado nela
+// "!==" significa desigualdade, comparando valor e tipos
